@@ -1,0 +1,7 @@
+<sly data-sly-use.model="com.mysite.core.models.CustomModel">
+    <h1>${model.title}</h1>
+    <p>${model.description}</p>
+    <ul data-sly-test="${model.propertyName}">
+        <li data-sly-list.item="${model.propertyName}"><span>${itemList.count}.</span> ${item}</li>
+    </ul>
+</sly>

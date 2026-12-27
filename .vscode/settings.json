@@ -1,0 +1,9 @@
+{
+    "java.autobuild.enabled": false,
+    "files.watcherExclude": {
+        "**/target/**": true
+    },
+    "search.exclude": {
+        "**/target/**": true
+    }
+}
